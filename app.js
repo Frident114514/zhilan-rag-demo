@@ -70,16 +70,10 @@ function icon(name, cls = '') {
 }
 
 const BRAND_MARK = `
-<svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-  <defs>
-    <linearGradient id="bmGrad" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#5EEAD4"/><stop offset=".52" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/>
-    </linearGradient>
-  </defs>
-  <circle cx="16" cy="16" r="11.5" stroke="url(#bmGrad)" stroke-width="1.8"/>
-  <ellipse cx="16" cy="16" rx="11.5" ry="4.6" stroke="rgba(148,200,255,.45)" stroke-width="1" transform="rotate(-28 16 16)"/>
-  <circle cx="16" cy="16" r="3.4" fill="url(#bmGrad)"/>
-  <circle cx="26.2" cy="8.6" r="1.5" fill="#5EEAD4"/>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="9" stroke="#ffffff" stroke-opacity=".45" stroke-width="1.3"/>
+  <path d="M5.5 15.6c2 0 3-1.3 3.9-2.9.9-1.6 2-3 3.7-3 1.2 0 2 .5 2.5 1.4" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M5.5 9.2h4.2M14.2 15.6h4.3" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
 </svg>`;
 
 /* --------------------------------------------------------------------------
